@@ -1,0 +1,22 @@
+date,property,category,revenue,expenses,room_revenue,notes
+2025-01-01,Bilvika Grand,Room Revenue,42100,18800,42100,Winter demand
+2025-01-01,Bilvika Grand,F&B,13400,8200,0,Banquet
+2025-01-01,Bilvika Grand,Spa,4100,2100,0,Packages
+2025-01-02,Bilvika Grand,Room Revenue,43800,19050,43800,Winter demand
+2025-01-02,Bilvika Grand,F&B,12600,7900,0,Restaurant
+2025-01-02,Bilvika Grand,Spa,3900,2050,0,Packages
+2025-01-03,Bilvika Grand,Room Revenue,45200,19400,45200,Weekend lift
+2025-01-03,Bilvika Grand,F&B,14800,8750,0,Banquet
+2025-01-03,Bilvika Grand,Spa,4700,2300,0,Weekend
+2025-01-04,Bilvika Grand,Room Revenue,46900,20100,46900,Weekend lift
+2025-01-04,Bilvika Grand,F&B,15200,8900,0,Banquet
+2025-01-04,Bilvika Grand,Spa,5100,2550,0,Weekend
+2025-01-05,Bilvika Grand,Room Revenue,43100,18950,43100,Leisure
+2025-01-05,Bilvika Grand,F&B,11900,7400,0,Restaurant
+2025-01-05,Bilvika Grand,Spa,3700,1950,0,Leisure
+2025-01-06,Bilvika Grand,Room Revenue,39200,18100,39200,Weekday
+2025-01-06,Bilvika Grand,F&B,10400,6900,0,Restaurant
+2025-01-06,Bilvika Grand,Spa,3200,1750,0,Weekday
+2025-01-07,Bilvika Grand,Room Revenue,40100,18300,40100,Corporate
+2025-01-07,Bilvika Grand,F&B,11200,7100,0,Meeting
+2025-01-07,Bilvika Grand,Spa,3350,1800,0,Weekday
